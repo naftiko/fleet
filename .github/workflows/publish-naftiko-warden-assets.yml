@@ -71,7 +71,9 @@ jobs:
 
       - name: Publish to GitHub Packages
         working-directory: warden/plugins/scaffolder-backend-module-naftiko
-        run: npm publish
+        # npm 11 (Node 24) refuses to publish a prerelease without an explicit --tag. Every version
+        # here is a prerelease (1.0.0-betaN) and npm 10 published them under latest: keep that.
+        run: npm publish --tag latest
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
