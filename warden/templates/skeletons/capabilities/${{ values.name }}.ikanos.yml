@@ -1,6 +1,6 @@
 # @ikanos
 ---
-ikanos: "1.0.0-beta11"
+ikanos: "1.0.0-beta12"
 info:
   display: "${{ values.name }}"
 {%- if not values.empty %}
