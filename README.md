@@ -1,6 +1,6 @@
 # Naftiko Fleet
 
-Welcome to the **Naftiko Fleet**, the agentic capability platform. It applies [Spec-Driven Integration](https://shipyard.naftiko.io/ikanos/latest/concepts/spec-driven-integration/) to turn the APIs and data you already have into governed **capabilities** built around agent jobs. It is built on [Ikanos](https://github.com/naftiko/ikanos), the declarative MCP framework, and [Polychro](https://github.com/naftiko/polychro), the agentic spec linter.
+**Naftiko Fleet** is the agentic capability platform, for trusted business automation. It applies [Spec-Driven Integration](https://shipyard.naftiko.io/ikanos/latest/concepts/spec-driven-integration/) to turn the APIs and data you already have into governed **capabilities** built around agent jobs. It is built on [Ikanos](https://github.com/naftiko/ikanos), the declarative MCP framework, and [Polychro](https://github.com/naftiko/polychro), the agentic spec linter.
 
 > A *fleet* is what you call a group of ships sailing together — here, a group of capabilities running and governed as one.
 
