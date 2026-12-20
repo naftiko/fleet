@@ -1,6 +1,6 @@
 # Naftiko Fleet
 
-Welcome to the **Naftiko Fleet**, the Enterprise platform for [Spec-Driven Integration](https://shipyard.naftiko.io/ikanos/latest/concepts/spec-driven-integration/) — reinventing API integration for the AI era with governed, versatile **capabilities** that streamline the API sprawl created by massive SaaS and microservices growth.
+Welcome to the **Naftiko Fleet**, the agentic capability platform. It applies [Spec-Driven Integration](https://shipyard.naftiko.io/ikanos/latest/concepts/spec-driven-integration/) to turn the APIs and data you already have into governed **capabilities** built around agent jobs. It is built on [Ikanos](https://github.com/naftiko/ikanos), the declarative MCP framework, and [Polychro](https://github.com/naftiko/polychro), the agentic spec linter.
 
 > A *fleet* is what you call a group of ships sailing together — here, a group of capabilities running and governed as one.
 
@@ -17,7 +17,7 @@ The Naftiko Fleet delivers Spec-Driven Integration **end to end**, from authorin
 ## What the Fleet is *not*
 
 - **Not a single monolithic product.** The Fleet is three independently usable components, not one binary. You can adopt Crafter, Warden, or Skipper only when you need them.
-- **Not a paywall on the essentials.** The fleet always relies on **Ikanos** and **Polychro** which are fully open-source (Apache 2.0).
+- **Not a paywall on the essentials.** The Fleet always relies on **Ikanos** and **Polychro**, which are fully open source (Apache 2.0).
 - **Not an all-or-nothing platform.** Components compose, but none requires the others.
 
 ## :anchor: Dive deeper on the Shipyard
